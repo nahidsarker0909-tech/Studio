@@ -1,0 +1,6 @@
+{
+  "name": "RentLedger",
+  "description": "Tenant rent payment history tracker and SIM/SMS reminder manager supporting Cash, Bank, and bKash records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
